@@ -1,0 +1,64 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Community Waste Management System - Waterloo"/>
+        <attribute name="authors" value="Unisha B. Koroma"/>
+        <attribute name="about" value="PROG101 Assignment 1 - Community Waste Management System for Waterloo, Sierra Leone"/>
+        <attribute name="saved" value="2026-12-18 12:30:36 PM"/>
+        <attribute name="created" value="V0VMQ09NRSAyMDI2O0RFU0tUT1AtQkg1QkVJTDsyMDI2LTEyLTE4OzEyOjI3OjU3IFBNOzMxMDY="/>
+        <attribute name="edited" value="V0VMQ09NRSAyMDI2O0RFU0tUT1AtQkg1QkVJTDsyMDI2LTEyLTE4OzEyOjMwOjM2IFBNOzE7MzIwNQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <comment text="COMMUNITY WASTE MANAGEMENT SYSTEM - WATERLOO, SIERRA LEONE"/>
+            <comment text="Constants (Flowgorithm has no constants, so they are set once here)"/>
+            <declare name="communityName" type="String" array="False" size=""/>
+            <assign variable="communityName" expression="&quot;Waterloo&quot;"/>
+            <declare name="maxAttempts" type="Integer" array="False" size=""/>
+            <assign variable="maxAttempts" expression="3"/>
+            <comment text="Storage for up to 100 waste reports"/>
+            <declare name="ids" type="Integer" array="True" size="100"/>
+            <declare name="names" type="String" array="True" size="100"/>
+            <declare name="contacts" type="String" array="True" size="100"/>
+            <declare name="locations" type="String" array="True" size="100"/>
+            <declare name="wasteTypes" type="String" array="True" size="100"/>
+            <declare name="descriptions" type="String" array="True" size="100"/>
+            <declare name="statuses" type="String" array="True" size="100"/>
+            <declare name="reportCount" type="Integer" array="False" size=""/>
+            <assign variable="reportCount" expression="0"/>
+            <declare name="nextID" type="Integer" array="False" size=""/>
+            <assign variable="nextID" expression="1001"/>
+            <declare name="choice" type="Integer" array="False" size=""/>
+            <declare name="residentName" type="String" array="False" size=""/>
+            <declare name="contactNumber" type="String" array="False" size=""/>
+            <declare name="wasteLocation" type="String" array="False" size=""/>
+            <declare name="wasteType" type="String" array="False" size=""/>
+            <declare name="wasteDescription" type="String" array="False" size=""/>
+            <declare name="complete" type="Boolean" array="False" size=""/>
+            <declare name="attempts" type="Integer" array="False" size=""/>
+            <declare name="searchID" type="Integer" array="False" size=""/>
+            <declare name="foundIndex" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <declare name="newStatus" type="String" array="False" size=""/>
+            <comment text="Give every variable a starting value"/>
+            <assign variable="choice" expression="0"/>
+            <assign variable="residentName" expression="&quot;&quot;"/>
+            <assign variable="contactNumber" expression="&quot;&quot;"/>
+            <assign variable="wasteLocation" expression="&quot;&quot;"/>
+            <assign variable="wasteType" expression="&quot;&quot;"/>
+            <assign variable="wasteDescription" expression="&quot;&quot;"/>
+            <assign variable="newStatus" expression="&quot;&quot;"/>
+            <assign variable="complete" expression="false"/>
+            <assign variable="attempts" expression="0"/>
+            <assign variable="searchID" expression="0"/>
+            <assign variable="i" expression="0"/>
+            <assign variable="foundIndex" expression="-1"/>
+            <output expression="&quot;COMMUNITY WASTE MANAGEMENT SYSTEM&quot;" newline="True"/>
+            <output expression="&quot;COMMUNITY: &quot; &amp; communityName" newline="True"/>
+            <do expression="choice &lt;&gt; 4">
+                <comment text="Unsupported shape: body&#10;"/>
+            </do>
+        </body>
+    </function>
+</flowgorithm>
